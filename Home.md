@@ -36,7 +36,7 @@ where 'xxx' is your breakpoint value
         });
     });
 
-If you done rigth result will be:
+If you done right, the result will be:
 
         <div style="width: 350px">
             <h3 class="width-lt-600 width-lt-500 width-lt-400">h3 tag 350px width</h3>
